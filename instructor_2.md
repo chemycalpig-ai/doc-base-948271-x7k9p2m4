@@ -164,8 +164,10 @@ SV% по вратарям НХЛ \*\*89,70%\*\* (50 квалифицирован
 | Скамеечники | `/v1/gamecenter/<id>/right-rail` | scratches, тренеры, H2H |
 | Клубный темп | `/v1/club-stats//now` | shootingPctg, FO%, TOI. Коды: NJD (не NJ), MTL, DET, BOS, TBL, VGK, LAK, SJS |
 | **SV% вратарей лиги** | `api.nhle.com/stats/rest/en/goalie/summary?limit=200&cayenneExp=seasonId=20262027 and gameTypeId=2` | 79 вратарей: GP, GS, SA, SV, **savePct**, GAA, shutouts. Один вызов = вся лига. Скан в автозапуск. Проверено 27.11.2026 |
+| **GF/GA и темп клуба** | `api.nhle.com/stats/rest/en/team/summary?limit=40&cayenneExp=seasonId=20262027 and gameTypeId=2` | **32 клуба**: GF, GA, GP, GF/GP, GA/GP, PP%, PK%, shotsForPerGame. Источник λ по **П-Т6** (сезонная база). Один вызов. Проверено 29.11.2026 |
+| Игровой день (компактно) | `api-web.nhle.com/v1/score/ГГГГ-ММ-ДД?cb=` | все игры дня со счётом, `gameState`, SOG и минутами голов. **Вдвое легче** `/v1/schedule` (46 тыс. против 102 тыс.) |
+| Расписание клуба | `/v1/club-schedule//week\|month\|season/now` | даты, счёт, **тип периода** |
 
-| Расписание клуба | `/v1/club-schedule/<TEAM>/week\|month\|season/now` | даты, счёт, **тип периода** |
 | Таблица | `/v1/standings/now` | ⚠️ снимок отстаёт до 5 дней — для классов НЕ использовать (З3) |
 
 ### 🟢 НХЛ — HTML
